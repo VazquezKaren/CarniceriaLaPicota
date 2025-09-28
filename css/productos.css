@@ -1,0 +1,76 @@
+#productos {
+  background: var(--bg-muted);
+  padding: clamp(70px, 8vw, 120px) 20px;
+  scroll-margin-top: 90px;
+}
+
+/* Encabezado */
+#productos .section-heder {
+  text-align: center;
+  margin-bottom: 50px;
+}
+#productos .section-heder h3 {
+  margin: 0;
+  font-size: clamp(28px, 3vw, 36px);
+  font-weight: 900;
+  color: var(--brand);
+}
+
+/* Grid */
+#productos .cartas {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Tarjeta */
+#productos .course-card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease;
+  min-height: 100%;
+}
+#productos .course-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 38px rgba(0, 0, 0, .10);
+}
+
+/* Partes internas */
+#productos .card-img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  display: block;
+}
+#productos .card-body {
+  padding: 18px 18px 20px;
+}
+#productos .card-title {
+  font-size: 1.15rem;
+  font-weight: 900;
+  margin: 0 0 8px;
+  color: var(--text);
+}
+#productos .card-text {
+  color: #444;
+  line-height: 1.55;
+  margin: 0 0 14px;
+}
+#productos .card-actions {
+  margin-top: auto;
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  #productos .cartas { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  #productos .cartas { grid-template-columns: 1fr; }
+}

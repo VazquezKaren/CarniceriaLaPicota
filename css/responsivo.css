@@ -1,0 +1,96 @@
+@media (max-width: 1024px){
+  #logo{
+    height: 44px;
+    margin: 8px 24px 0 40px;
+  }
+
+  #menu > #navegacionMenu > a{
+    font-size: 18px;
+    padding: 8px 10px;
+  }
+}
+
+@media (max-width: 768px){
+  #logo{
+    height: 40px;
+    margin: 8px 16px 0 16px;
+  }
+
+  .nombre1{
+    font-size: 24px;
+  }
+
+  .nombre2{
+    font-size: 16px;
+  }
+
+  #menu > #navegacionMenu > a{
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px){
+  #menu{
+    padding: 8px 10px 0 10px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  #logo{
+    height: 32px;
+    margin: 6px 10px 0 10px;
+  }
+
+  #navegacionMenu{
+    order: 3;
+    width: 100%;
+    justify-content: space-evenly;
+    gap: 0;
+    margin: 6px 0 0 0;
+  }
+
+  #menu > #navegacionMenu > a{
+    font-size: 13px;
+    padding: 6px 8px;
+  }
+}
+
+@media (max-width: 1024px){
+  #productos .cartas{
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+}
+
+@media (max-width: 600px){
+  #productos .cartas{
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 992px){
+  #servicios > .serv{
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+}
+
+@media (max-width: 640px){
+  #servicios > .serv{
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px){
+  #nosotros .nos-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .footer-wrap{
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px){
+  .valores{
+    grid-template-columns: 1fr;
+  }
+}

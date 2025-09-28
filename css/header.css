@@ -1,0 +1,105 @@
+#menu{
+  background: transparent;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  z-index: 100;
+  transition: background-color .3s, box-shadow .3s, backdrop-filter .3s;
+  padding: 5px 0 0 0;
+}
+
+#logo{
+  height: 50px;
+  margin: 8px 35px 0 80px;
+}
+
+#nombreMenu{
+  display: flex;
+  flex-direction: column;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: left;
+  user-select: none;
+}
+
+#nombreMenu > a{
+  color: #fff;
+  text-decoration: none;
+  transition: color .25s;
+}
+
+.nombre1{
+  font-size: 30px;
+  font-weight: 700;
+  padding-top: 5px;
+}
+
+.nombre2{
+  font-size: 18px;
+}
+
+#navegacionMenu{
+  margin-left: 430px;
+  margin-right: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+}
+
+#menu > #navegacionMenu > a{
+  color: #fff;
+  text-decoration: none;
+  font-size: 19px;
+  padding: 10px 12px;
+  transition: color .25s;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#menu.menu--overlay{
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+#menu.menu--overlay #navegacionMenu a{
+  color: #fff;
+}
+
+#menu.menu--overlay #navegacionMenu a:hover{
+  color: #e11d48;
+}
+
+#menu.menu--overlay #nombreMenu .nombre1{
+  color: #fff;
+  font-weight: 800;
+}
+#menu.menu--overlay #nombreMenu .nombre2{
+  color: #e11d48;
+}
+
+#menu.menu--solid{
+  background: rgba(255,255,255,.92);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 30px rgba(0,0,0,.08);
+}
+
+#menu.menu--solid #navegacionMenu a{
+  color: #111;
+}
+
+#menu.menu--solid #navegacionMenu a:hover{
+  color: #e11d48;
+}
+
+#menu.menu--solid #nombreMenu .nombre1{
+  color: #111;
+  font-weight: 800;
+}
+
+#menu.menu--solid #nombreMenu .nombre2{
+  color: #e11d48;
+}

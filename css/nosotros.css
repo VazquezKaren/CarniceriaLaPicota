@@ -1,0 +1,123 @@
+#nosotros{
+  background: var(--bg-muted);
+  padding: clamp(40px,6vw,80px) 20px;
+  color: var(--text);
+  
+}
+
+#nosotros .nos-header{
+  text-align:center;
+  margin-bottom:40px;
+}
+#nosotros .nos-header h3{
+  margin:0;
+  font-size:clamp(28px,3vw,36px);
+  font-weight:900;
+  color:var(--brand);
+}
+#nosotros .nos-header p{
+  color:#555;
+  margin:10px auto 0;
+  max-width:740px;
+}
+
+#nosotros .nos-grid{
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0,1fr));
+  gap:24px;
+  max-width:1100px;
+  margin:40px auto 12px;
+}
+
+#nosotros .nos-card{
+  background:#fff;
+  border:1px solid #eee;
+  border-radius:16px;
+  padding:18px;
+  display:grid;
+  grid-template-columns:60px 1fr;
+  gap:14px;
+  box-shadow: var(--shadow);
+  margin-bottom: 80px;
+  margin-top: 20px;
+}
+.nos-icon{
+  width:60px;
+  height:60px;
+  border-radius:14px;
+  display:grid;
+  place-items:center;
+  background: var(--brand);
+  color:#fff;
+  box-shadow: var(--shadow);
+}
+.nos-title{
+  font-size:1.15rem;
+  font-weight:900;
+  color:var(--text);
+  margin:2px 0 6px;
+}
+#nosotros .nos-card p{
+  color:#444;
+  line-height:1.65;
+}
+
+.valores{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:16px;
+  max-width:1100px;
+  margin:18px auto 0;
+  text-align:center;
+}
+#nosotros .valores > *{
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.valor-icon{
+  width:64px;
+  height:64px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  margin:0 auto 12px;
+  font-size:26px;
+  background:var(--brand);
+  color:#fff;
+}
+
+.valores h5{
+  margin:0;
+  font-weight:900;
+  font-size:1.08rem;
+  color:var(--text);
+}
+.valores p{
+  margin-top:8px;
+  color:#444;
+  line-height:1.6;
+}
+
+#nosotros .valores + .nos-grid{
+  margin-top: clamp(24px, 5vw, 48px);
+}
+#nosotros .nos-grid + .valores{
+  margin-top: clamp(24px, 5vw, 48px);
+}
+
+@media (max-width:900px){
+  #nosotros .nos-grid{
+    grid-template-columns:1fr;
+  }
+  .valores{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+@media (max-width:520px){
+  .valores{
+    grid-template-columns:1fr;
+  }
+}
